@@ -1,0 +1,30 @@
+:root{
+    --primary-color:#1F1F1F;
+    --secondary-color:#FEFEFF;
+    --color-1:#BEBEBE;
+    --color-2:#C1DEE8;
+    --color:#FBD9B9;
+    --color-3:#1F1F1F;
+   
+}
+.black{
+    color: var(--primary-color) !important
+}
+.space{
+    gap: 30px;
+}
+.bg{
+    background-color: var(--secondary-color) !important
+}
+.outline{
+    border: 1px solid var(--color-1) !important
+}
+.background{
+    background-image: linear-gradient(#C1DEE8,#FBD9B9)  !important
+}
+.white{
+    color: var(--secondary-color) !important
+}
+.brown{
+   background-color: var(--color-3) !important
+}
